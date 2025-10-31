@@ -3,7 +3,6 @@ Personal-lfs-iigs-install wiki!
 
 ## <a id="Cbindgen0290">[Cbindgen-0.29.0](https://www.linuxfromscratch.org/blfs/view/stable/general/cbindgen.html)
 
-Cbindgen Dependencies
 Required
 * [rustc-1.89.0](#rustc1890)						
 
@@ -16,8 +15,23 @@ Recommended
 * [nghttp2-1.66.0](#nghttp21660)					
 
 ## <a id="cURL8150">[cURL-8.15.0](https://www.linuxfromscratch.org/blfs/view/stable/basicnet/curl.html)
+
+Recommended
+* [libpsl-0.21.5](#libpsl0215)
+
+Recommended at runtime
+* [make-ca-1.16.1](#makeca1161)
+
 ## <a id="Cython313">[Cython-3.1.3](https://www.linuxfromscratch.org/blfs/view/stable/general/python-modules.html#cython)
+
+No Dependencies
+
 ## <a id="dbus1162">[dbus-1.16.2](https://www.linuxfromscratch.org/blfs/view/stable/general/dbus.html)
+
+Recommended
+
+* [Xorg Libraries](#XorgLibs)
+
 ## <a id="docbookxml45">[docbook-xml-4.5](https://www.linuxfromscratch.org/blfs/view/stable/pst/docbook.html)
 ## <a id="docbookxslnons1792">[docbook-xsl-nons-1.79.2](https://www.linuxfromscratch.org/blfs/view/stable/pst/docbook-xsl.html)
 ## <a id="docutils0212">[docutils-0.21.2](https://www.linuxfromscratch.org/blfs/view/stable/general/python-modules.html#docutils)
@@ -78,7 +92,6 @@ Recommended
 
 ## <a id="xinit144">[xinit-1.4.4](https://www.linuxfromscratch.org/blfs/view/stable/x/xinit.html)
 
-Xinit Dependencies
 Required
 * [Xorg Libraries](#XorgLibs)
 
