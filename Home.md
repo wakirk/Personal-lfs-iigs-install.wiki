@@ -33,10 +33,35 @@ Recommended
 * [Xorg Libraries](#XorgLibs)
 
 ## <a id="docbookxml45">[docbook-xml-4.5](https://www.linuxfromscratch.org/blfs/view/stable/pst/docbook.html)
+
+Required
+
+* [libarchive-3.8.1](#libarchive381)
+* [libxml2-2.14.5](#libxml22145)
+
 ## <a id="docbookxslnons1792">[docbook-xsl-nons-1.79.2](https://www.linuxfromscratch.org/blfs/view/stable/pst/docbook-xsl.html)
+
+Recommended (at runtime)
+* [libxml2-2.14.5](#libxml22145)
+
 ## <a id="docutils0212">[docutils-0.21.2](https://www.linuxfromscratch.org/blfs/view/stable/general/python-modules.html#docutils)
+
+No Dependencies
+
 ## <a id="duktape270">[duktape-2.7.0](https://www.linuxfromscratch.org/blfs/view/stable/general/duktape.html)
+
+No Dependencies
+
 ## <a id="elogind25517">[elogind-255.17](https://www.linuxfromscratch.org/blfs/view/stable/general/elogind.html)
+
+Recommended
+* [dbus-1.16.2](#dbus1162)
+* [Shadow-4.18.0](#Shadow4180) (Includes PAM)
+* [Polkit-126](#Polkit126)
+* [docbook-xml-4.5](#docbookxml45)
+* [docbook-xsl-nons-1.79.2](#docbookxslnons1792)
+[libxslt-1.1.43](https://www.linuxfromscratch.org/blfs/view/stable/general/libxslt.html) (all three to build the man pages)
+
 ## <a id="Fontconfig2171">[Fontconfig-2.17.1](https://www.linuxfromscratch.org/blfs/view/stable/general/fontconfig.html)
 ## <a id="FreeType2133">[FreeType-2.13.3](https://www.linuxfromscratch.org/blfs/view/stable/general/freetype2.html)
 ## <a id="GCC1520">[GCC-15.2.0](https://www.linuxfromscratch.org/blfs/view/stable/general/gcc.html)
