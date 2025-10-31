@@ -7,8 +7,14 @@ Cbindgen Dependencies
 Required
 * [rustc-1.89.0](#rustc1890)						
 
-
 ## <a id="CMake410">[CMake-4.1.0](https://www.linuxfromscratch.org/blfs/view/stable/general/cmake.html)
+
+Recommended
+* [cURL-8.15.0](#cURL8150)
+* [libarchive-3.8.1](#libarchive381)				
+* [libuv-1.51.0](#libuv1510)						
+* [nghttp2-1.66.0](#nghttp21660)					
+
 ## <a id="cURL8150">[cURL-8.15.0](https://www.linuxfromscratch.org/blfs/view/stable/basicnet/curl.html)
 ## <a id="Cython313">[Cython-3.1.3](https://www.linuxfromscratch.org/blfs/view/stable/general/python-modules.html#cython)
 ## <a id="dbus1162">[dbus-1.16.2](https://www.linuxfromscratch.org/blfs/view/stable/general/dbus.html)
