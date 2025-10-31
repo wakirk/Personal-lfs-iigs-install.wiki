@@ -1,15 +1,11 @@
 Personal-lfs-iigs-install wiki!
 
+
 # <a id="Cbindgen0290">[Cbindgen-0.29.0](https://www.linuxfromscratch.org/blfs/view/stable/general/cbindgen.html)
-xinit Dependencies
+
+Cbindgen Dependencies
 Required
-* [Xorg Libraries](#XorgLibs)						
-
-Recommended (runtime only)
-* [twm-1.0.13.1](#twm10131)
-* [xclock-1.1.1](#xclock111) 						
-* [xterm-401](#xterm401)							
-
+* [rustc-1.89.0](#rustc1890)						
 
 
 # <a id="CMake410">[CMake-4.1.0](https://www.linuxfromscratch.org/blfs/view/stable/general/cmake.html)
@@ -73,7 +69,18 @@ Recommended (runtime only)
 # <a id="xclock111">[xclock-1.1.1](https://www.linuxfromscratch.org/blfs/view/stable/x/xclock.html)
 # <a id="xcursorthemes107">[xcursor-themes-1.0.7](https://www.linuxfromscratch.org/blfs/view/stable/x/xcursor-themes.html)
 # <a id="xcbproto1170">[xcb-proto-1.17.0](https://www.linuxfromscratch.org/blfs/view/stable/x/xcb-proto.html)
+
 # <a id="xinit144">[xinit-1.4.4](https://www.linuxfromscratch.org/blfs/view/stable/x/xinit.html)
+
+Xinit Dependencies
+Required
+* [Xorg Libraries](#XorgLibs)
+
+Recommended (runtime only)
+* [twm-1.0.13.1](#twm10131)
+* [xclock-1.1.1](#xclock111)
+* [xterm-401](#xterm401)
+
 # <a id="XKeyboardConfig245">[XKeyboardConfig-2.45](https://www.linuxfromscratch.org/blfs/view/stable/x/xkeyboard-config.html)
 # <a id="XorgApplications">[Xorg Applications](https://www.linuxfromscratch.org/blfs/view/stable/x/x7app.html)
 # <a id="XorgFonts">[Xorg Fonts](https://www.linuxfromscratch.org/blfs/view/stable/x/x7font.html)
