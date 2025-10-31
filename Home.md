@@ -61,7 +61,7 @@ See [title](#link).
 * [SPIRV-Tools-1.4.321.0](#SPIRVTools143210)		<a id="SPIRVTools143210">[SPIRV-Tools-1.4.321.0](https://www.linuxfromscratch.org/blfs/view/stable/general/spirv-tools.html)
 * [twm-1.0.13.1](#twm10131)							<a id="twm10131">[twm-1.0.13.1](https://www.linuxfromscratch.org/blfs/view/stable/x/twm.html)
 * [util-macros-1.20.2](#utilmacros1202)				<a id="utilmacros1202">[util-macros-1.20.2](https://www.linuxfromscratch.org/blfs/view/stable/x/util-macros.html)
-* [Vulkan-Headers-1.4.321](#VulkanHeaders14321)		<a id="Vulkan-Headers-1.4.321">[Vulkan-Headers-1.4.321](https://www.linuxfromscratch.org/blfs/view/stable/x/vulkan-headers.html)
+* [Vulkan-Headers-1.4.321](#VulkanHeaders14321)		<a id="VulkanHeaders14321">[Vulkan-Headers-1.4.321](https://www.linuxfromscratch.org/blfs/view/stable/x/vulkan-headers.html)
 * [Which-2.23](#Which223)							<a id="Which223">[Which-2.23](https://www.linuxfromscratch.org/blfs/view/stable/general/which.html)
 * [xbitmaps-1.1.3](#xbitmaps113)					<a id="xbitmaps113">[xbitmaps-1.1.3](https://www.linuxfromscratch.org/blfs/view/stable/x/xbitmaps.html)
 * [xclock-1.1.1](#xclock111) 						<a id="xclock111">[xclock-1.1.1](https://www.linuxfromscratch.org/blfs/view/stable/x/xclock.html)
