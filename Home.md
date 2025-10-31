@@ -1,6 +1,17 @@
 Personal-lfs-iigs-install wiki!
 
 # <a id="Cbindgen0290">[Cbindgen-0.29.0](https://www.linuxfromscratch.org/blfs/view/stable/general/cbindgen.html)
+xinit Dependencies
+Required
+* [Xorg Libraries](#XorgLibs)						
+
+Recommended (runtime only)
+* [twm-1.0.13.1](#twm10131)
+* [xclock-1.1.1](#xclock111) 						
+* [xterm-401](#xterm401)							
+
+
+
 # <a id="CMake410">[CMake-4.1.0](https://www.linuxfromscratch.org/blfs/view/stable/general/cmake.html)
 # <a id="cURL8150">[cURL-8.15.0](https://www.linuxfromscratch.org/blfs/view/stable/basicnet/curl.html)
 # <a id="Cython313">[Cython-3.1.3](https://www.linuxfromscratch.org/blfs/view/stable/general/python-modules.html#cython)
